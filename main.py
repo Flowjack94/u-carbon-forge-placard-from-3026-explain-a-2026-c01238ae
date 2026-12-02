@@ -1,6 +1,7 @@
 """Placard from 3026: Explain a 2026 Household Object to Future Archaeologists.
 
 Writes a single deadpan museum wall card (one sentence) to /output/entry.txt.
+The placard is one single sentence, deadpan throughout.
 Deterministic, stdlib only, no network.
 """
 
